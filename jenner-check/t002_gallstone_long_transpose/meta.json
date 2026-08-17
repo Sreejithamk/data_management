@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_gallstone_long_transpose",
+  "source_file": "Correlations and longitudinal data.sas (Sample 2, lines 87-134)",
+  "source_blob_sha": "ca4c04134de9fbe7edcbc4318523825b6068e345",
+  "source_commit": "433a4a52d868ca644fd663759ddbda4d3377e784",
+  "notes": "Gallstone-study longitudinal analysis: PROC FREQ by group, PROC TABULATE of monthly cholesterol means by group, PROC TRANSPOSE reshaping wide (Month0..Month24) to long format, PROC SGPLOT/SGPANEL profile plots over time. Original INFILE of a hardcoded /folders/myfolders path replaced with inline DATALINES (8 rows) matching the author's fixed INPUT layout. Also fixed the source's own dangling reference to an undefined 'New_long' dataset on the PROC SGPLOT line (should be TransNewLong, the dataset actually built two steps earlier) and spelled out the VAR Month: colon-wildcard as its five expanded names, since Jenner's PROC TABULATE VAR statement grammar does not yet accept the colon-wildcard token (filed as a regression test upstream in set/, not mentioned in the PR)."
+}
