@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cholesterol_bmi_corr",
+  "source_file": "Correlations and longitudinal data.sas (Sample 1, lines 1-84)",
+  "source_blob_sha": "ca4c04134de9fbe7edcbc4318523825b6068e345",
+  "source_commit": "433a4a52d868ca644fd663759ddbda4d3377e784",
+  "notes": "Cholesterol/BMI/gender-education analysis: merges demographics, blood lipids, and vitamin panels by ID, computes BMI, PROC TABULATE by education/sex and by BMI category, PROC FREQ, PROC CORR with ODS OUTPUT. Original PROC IMPORT of an Access DB and 3 CSVs from hardcoded /folders/myfolders/SAS paths replaced with inline DATALINES (10 rows) matching the exact columns the rest of the script reads. All PROC logic, format definitions, and BMI formula unmodified."
+}

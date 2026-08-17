@@ -1,0 +1,97 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA demog
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote demog (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA blood
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote blood (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA vitc
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote vitc (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Demog
+
+NOTE: Read 10 rows from Demog.
+NOTE: Wrote Demog (10 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Blood
+
+NOTE: Read 10 rows from Blood.
+NOTE: Wrote Blood (10 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=VitC
+
+NOTE: Read 10 rows from VitC.
+NOTE: Wrote VitC (10 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA mix
+
+NOTE: Stream 1 processed 10 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 10 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 10 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote mix (10 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mix
+
+NOTE: PROC PRINT completed: 10 observations printed, 15 variables
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT EDUC defined (2 ranges).
+NOTE: FORMAT Sex defined (2 ranges).
+NOTE: FORMAT Marital defined (4 ranges).
+NOTE: FORMAT Smoke defined (3 ranges).
+NOTE: FORMAT bmi defined (3 ranges).
+NOTE: PROC TABULATE
+NOTE: DATA Probmi
+
+
+NOTE: Read 10 rows from mix.
+NOTE: Wrote Probmi (10 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Probmi
+
+NOTE: PROC PRINT completed: 10 observations printed, 16 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC TABULATE
+NOTE: PROC CORR data=probmi
+
+Output Added:
+-------------
+Name:       SimpleStats
+Label:      Simple Statistics
+Template:   base.simplestats
+Path:       Corr.SimpleStats
+-------------
+Output Added:
+-------------
+Name:       PearsonCorr
+Label:      Pearson Correlation Coefficients
+Template:   base.pearsoncorr
+Path:       Corr.PearsonCorr
+-------------
+NOTE: PROC PRINT data=PCorr
+
+NOTE: PROC PRINT completed: 6 observations printed, 3 variables
